@@ -1,0 +1,4 @@
+﻿Mô hình,MAE (GBP),RMSE (GBP),Số dự báo Âm (<0),Tỷ lệ dự báo Âm,Giá trị nhỏ nhất (GBP),Tổng doanh thu dự báo,Doanh thu thực tế,Chênh lệch doanh thu
+Baseline OLS,10.6888,24.7177,0,0.00%,0.16,43019.66,45843.1,-6.16%
+Tobit Model (MLE),11.1603,24.5825,0,0.00%,3.22,47219.46,45843.1,+3.00%
+Two-Part Hurdle Model,10.688,24.9808,0,0.00%,2.4,46164.76,45843.1,+0.70%

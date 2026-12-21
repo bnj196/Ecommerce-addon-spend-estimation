@@ -1,0 +1,186 @@
+[
+  {
+    "feature": "main_spend",
+    "business_meaning": "Tổng tiền hàng chính trong giỏ (GBP)",
+    "mean_non_buyer_Y0": "342.577",
+    "mean_high_buyer_top25": "545.485",
+    "diff_high_vs_zero": "202.908",
+    "ratio_high_to_zero": "1.59"
+  },
+  {
+    "feature": "main_quantity",
+    "business_meaning": "Tổng số lượng sản phẩm chính",
+    "mean_non_buyer_Y0": "180.551",
+    "mean_high_buyer_top25": "322.093",
+    "diff_high_vs_zero": "141.542",
+    "ratio_high_to_zero": "1.78"
+  },
+  {
+    "feature": "hour_of_day",
+    "business_meaning": "Giờ lập hóa đơn trong ngày",
+    "mean_non_buyer_Y0": "12.603",
+    "mean_high_buyer_top25": "12.008",
+    "diff_high_vs_zero": "-0.595",
+    "ratio_high_to_zero": "0.95"
+  },
+  {
+    "feature": "day_of_week",
+    "business_meaning": "Thứ trong tuần (0=Thứ 2 .. 6=CN)",
+    "mean_non_buyer_Y0": "2.54",
+    "mean_high_buyer_top25": "2.293",
+    "diff_high_vs_zero": "-0.247",
+    "ratio_high_to_zero": "0.9"
+  },
+  {
+    "feature": "n_unique_items",
+    "business_meaning": "Số mã sản phẩm (StockCode) khác nhau",
+    "mean_non_buyer_Y0": "17.56",
+    "mean_high_buyer_top25": "25.48",
+    "diff_high_vs_zero": "7.92",
+    "ratio_high_to_zero": "1.45"
+  },
+  {
+    "feature": "avg_item_price",
+    "business_meaning": "Đơn giá trung bình mỗi món chính (GBP)",
+    "mean_non_buyer_Y0": "5.87",
+    "mean_high_buyer_top25": "1.935",
+    "diff_high_vs_zero": "-3.935",
+    "ratio_high_to_zero": "0.33"
+  },
+  {
+    "feature": "max_item_price",
+    "business_meaning": "Đơn giá món chính đắt nhất trong giỏ (GBP)",
+    "mean_non_buyer_Y0": "12.521",
+    "mean_high_buyer_top25": "10.396",
+    "diff_high_vs_zero": "-2.125",
+    "ratio_high_to_zero": "0.83"
+  },
+  {
+    "feature": "prior_orders",
+    "business_meaning": "Số đơn hàng trước đó của khách (Frequency)",
+    "mean_non_buyer_Y0": "15.496",
+    "mean_high_buyer_top25": "11.463",
+    "diff_high_vs_zero": "-4.033",
+    "ratio_high_to_zero": "0.74"
+  },
+  {
+    "feature": "prior_avg_spend",
+    "business_meaning": "Chi tiêu TB các đơn trước đó (Monetary)",
+    "mean_non_buyer_Y0": "387.265",
+    "mean_high_buyer_top25": "554.005",
+    "diff_high_vs_zero": "166.74",
+    "ratio_high_to_zero": "1.43"
+  },
+  {
+    "feature": "recency_days",
+    "business_meaning": "Số ngày kể từ lần mua gần nhất (Recency)",
+    "mean_non_buyer_Y0": "40.73",
+    "mean_high_buyer_top25": "46.481",
+    "diff_high_vs_zero": "5.751",
+    "ratio_high_to_zero": "1.14"
+  },
+  {
+    "feature": "month",
+    "business_meaning": "Tháng trong năm",
+    "mean_non_buyer_Y0": "7.408",
+    "mean_high_buyer_top25": "7.528",
+    "diff_high_vs_zero": "0.12",
+    "ratio_high_to_zero": "1.02"
+  },
+  {
+    "feature": "is_uk",
+    "business_meaning": "Khách hàng nội địa Anh (UK)",
+    "mean_non_buyer_Y0": "0.963",
+    "mean_high_buyer_top25": "0.382",
+    "diff_high_vs_zero": "-0.581",
+    "ratio_high_to_zero": "0.4"
+  },
+  {
+    "feature": "is_returning",
+    "business_meaning": "Khách hàng quay lại (đã từng mua trước đó)",
+    "mean_non_buyer_Y0": "0.847",
+    "mean_high_buyer_top25": "0.821",
+    "diff_high_vs_zero": "-0.026",
+    "ratio_high_to_zero": "0.97"
+  },
+  {
+    "feature": "is_peak_season",
+    "business_meaning": "Mùa cao điểm lễ hội (Tháng 11–12)",
+    "mean_non_buyer_Y0": "0.255",
+    "mean_high_buyer_top25": "0.252",
+    "diff_high_vs_zero": "-0.003",
+    "ratio_high_to_zero": "0.99"
+  },
+  {
+    "feature": "cat_CHRISTMAS",
+    "business_meaning": "Ngành hàng chủ đạo: Giáng sinh / Lễ hội",
+    "mean_non_buyer_Y0": "0.037",
+    "mean_high_buyer_top25": "0.037",
+    "diff_high_vs_zero": "0.0",
+    "ratio_high_to_zero": "1.0"
+  },
+  {
+    "feature": "cat_GIFT_DECOR",
+    "business_meaning": "Ngành hàng chủ đạo: Quà tặng & Trang trí",
+    "mean_non_buyer_Y0": "0.253",
+    "mean_high_buyer_top25": "0.11",
+    "diff_high_vs_zero": "-0.143",
+    "ratio_high_to_zero": "0.43"
+  },
+  {
+    "feature": "cat_KITCHEN_HOME",
+    "business_meaning": "Ngành hàng chủ đạo: Gia dụng / Nhà bếp",
+    "mean_non_buyer_Y0": "0.148",
+    "mean_high_buyer_top25": "0.203",
+    "diff_high_vs_zero": "0.055",
+    "ratio_high_to_zero": "1.37"
+  },
+  {
+    "feature": "cat_STATIONERY_CRAFT",
+    "business_meaning": "Ngành hàng chủ đạo: Văn phòng phẩm / Thủ công",
+    "mean_non_buyer_Y0": "0.025",
+    "mean_high_buyer_top25": "0.012",
+    "diff_high_vs_zero": "-0.013",
+    "ratio_high_to_zero": "0.48"
+  },
+  {
+    "feature": "country_Germany",
+    "business_meaning": "Thị trường quốc tế: Đức (Germany)",
+    "mean_non_buyer_Y0": "0.004",
+    "mean_high_buyer_top25": "0.256",
+    "diff_high_vs_zero": "0.252",
+    "ratio_high_to_zero": "64.0"
+  },
+  {
+    "feature": "country_France",
+    "business_meaning": "Thị trường quốc tế: Pháp (France)",
+    "mean_non_buyer_Y0": "0.005",
+    "mean_high_buyer_top25": "0.102",
+    "diff_high_vs_zero": "0.097",
+    "ratio_high_to_zero": "20.4"
+  },
+  {
+    "feature": "country_EIRE",
+    "business_meaning": "Thị trường quốc tế: Ireland (EIRE)",
+    "mean_non_buyer_Y0": "0.009",
+    "mean_high_buyer_top25": "0.024",
+    "diff_high_vs_zero": "0.015",
+    "ratio_high_to_zero": "2.67"
+  },
+  {
+    "feature": "country_Other",
+    "business_meaning": "Thị trường quốc tế khác (Other)",
+    "mean_non_buyer_Y0": "0.018",
+    "mean_high_buyer_top25": "0.236",
+    "diff_high_vs_zero": "0.218",
+    "ratio_high_to_zero": "13.11"
+  },
+  {
+    "feature": "addon_spend",
+    "business_meaning": "addon_spend",
+    "mean_non_buyer_Y0": "0.0",
+    "mean_high_buyer_top25": "109.958",
+    "diff_high_vs_zero": "109.958",
+    "ratio_high_to_zero": ""
+  }
+]

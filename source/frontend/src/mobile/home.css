@@ -1,0 +1,179 @@
+.phone-stage {
+  --blue: #1D4ED8;
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(ellipse at top,#fff,#edf2f8);
+}
+.phone-shell {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: white;
+  width: 100%;
+  height: 100dvh;
+}
+.phone-status { display:none }
+.store-scroll { background: linear-gradient(white 22%, #f4f7fb 86%); }
+.shop-home,.shop-nav {
+  color: #0c1727;
+  font: 500 14px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+}
+.shop-home {
+  margin-inline:-16px;
+  padding-inline:20px;
+  overflow-x:clip;
+  container-type:inline-size;
+}
+.shop-home button,.shop-nav button { cursor:pointer }
+.shop-home button:active,.shop-nav button:active { opacity:.74 }
+.shop-home :is(header,form,.benefits,.bundle-top,.pair,.items,button),.shop-nav,.shop-nav button {
+  display:flex;
+  align-items:center;
+  gap:7px;
+}
+.shop-home header { font-weight:600; gap:11px; font-size:15px }
+.shop-home header button,.avatar {
+  position:relative;
+  width:39px;
+  height:39px;
+  justify-content:center;
+  border:1px solid #e0e5ed;
+  border-radius:50%;
+  margin-left:auto;
+}
+.avatar { display:grid; place-items:center; margin:0; background:#e4edff; color:#234994 }
+.avatar:after,.shop-home header b { content:''; position:absolute; border-radius:50%; border:1.5px solid white }
+.avatar:after { bottom:0; right:0; background:#25b572; width:11px; height:11px }
+.shop-home header b { top:-4px; right:-4px; background:#e43d40; color:white; font:600 11px/17px Arial; min-width:20px }
+.shop-home h1 {
+  font-size:clamp(24px,8.25cqw,32px);
+  line-height:1.15;
+  letter-spacing:-.95px;
+  font-weight:700;
+  margin:20px 0 16px;
+}
+.shop-home form { border-radius:24px; background:#f3f5f8; border:1px solid #e1e6ed; padding-right:14px; gap:0 }
+.shop-home form:focus-within { outline:2px solid var(--blue) }
+.shop-home form button { justify-content:center; width:42px; height:42px; color:#647184 }
+.shop-home input { flex:1; min-width:0; outline:none; font-weight:400 }
+.shop-home input::placeholder { color:#646e7e }
+.deck { position:relative; margin:20px 0 17px; isolation:isolate; touch-action:pan-y }
+.feature,.peek { border-radius:22px; border:1px solid #dfe7f2; box-shadow:0 9px 20px #16376619,0 2px 5px #16376608 }
+.feature {
+  position:relative;
+  width:89%;
+  margin:auto;
+  text-align:center;
+  padding:16px 17px;
+  background:linear-gradient(160deg,#fff 20%,#eef5ff);
+}
+.edge { position:absolute; top:10%; height:80%; width:calc(5.5% + 20px) }
+.prev { left:-20px }
+.next { right:-20px }
+.peek {
+  display:flex;
+  align-items:center;
+  z-index:-1;
+  position:absolute;
+  height:100%;
+  width:155px;
+  pointer-events:none;
+  overflow:hidden;
+  flex-direction:column;
+  justify-content:space-evenly;
+  filter:blur(1px);
+  opacity:.75;
+}
+.prev .peek { left:-25px; transform:rotate(-10deg); background:#ede7ff }
+.next .peek { right:-25px; transform:rotate(10deg); background:#ffebdf }
+.peek:after { content:''; width:82%; height:28px; background:#976ad4; border-radius:15px }
+.next .peek:after { background:#ee855f }
+.artwork {
+  display:flex;
+  justify-content:center;
+  align-items:end;
+  height:clamp(108px,39cqw,154px);
+  margin:0 auto 8px;
+  mix-blend-mode:multiply;
+}
+.bag {
+  display:block;
+  aspect-ratio:1;
+  object-fit:cover;
+  object-position:left;
+  height:100%;
+  width:auto;
+  min-width:0;
+  mix-blend-mode:multiply;
+}
+.lunch { object-position:right }
+.artwork .bag { height:100%; flex:none }
+.art-0 .lunch { height:78%; margin-left:-7%; transform:translateY(3%) }
+.peek .artwork { transform:scale(.8) }
+.shop-home h2 { font-size:13px; font-weight:700; text-transform:uppercase }
+.feature h2 { font-size:clamp(17px,5.7cqw,21px); color:#112248; letter-spacing:-.5px; margin-bottom:12px }
+.shop-home .primary {
+  background:var(--blue);
+  color:white;
+  border-radius:24px;
+  width:100%;
+  min-height:39px;
+  justify-content:center;
+  font-size:13px;
+  font-weight:600;
+}
+.shop-home .primary:hover { background:#193fb2 }
+.benefits,.bundle { background:white; border:1px solid #e1e7ef; box-shadow:0 4px 12px #1226420a }
+.shop-home .benefits {
+  padding:12px 4px;
+  font-size:clamp(10px,3.45cqw,13px);
+  justify-content:center;
+  gap:1.5cqw;
+  border-radius:12px;
+}
+.benefits svg { width:15px; height:15px; color:var(--blue) }
+.benefits i { width:3px; height:3px; border-radius:50%; background:#98a9be; margin:0 .8cqw }
+.bundle { margin:14px 0 0; padding:15px; border-radius:18px }
+.bundle-top { justify-content:space-between }
+.bundle-top strong { color:#be3735; font-size:12px; font-weight:600 }
+.bundle h3 { color:#465368; margin:5px 0 12px; font-size:13px }
+.pair>* { flex:1; min-width:0 }
+.shop-home .items { gap:3px }
+.items .bag { width:41%; height:auto; border-radius:10px }
+.items svg { border:1px solid #c4ccda; border-radius:50%; color:#697488; flex:none }
+.offer { color:var(--blue); font-weight:700; font-size:clamp(16px,5.6cqw,21px); text-align:center; letter-spacing:-.4px }
+.offer del { font-size:12px; font-weight:400; color:#687384 }
+.offer .primary { margin-top:7px; min-height:36px; font-size:12px }
+.shop-nav { flex:none; padding:10px 0 max(12px,env(safe-area-inset-bottom)); border-top:1px solid #e2e7ef; gap:0 }
+.shop-nav button { flex:1; flex-direction:column; color:#566175; font-size:11px; gap:5px; padding:3px 0 }
+.shop-nav button[aria-current] { color:var(--blue); font-weight:600 }
+@container (max-width:310px) {
+  .bundle { padding:11px }
+  .bundle-top strong,.offer del { font-size:10px }
+  .shop-home .primary { font-size:11px }
+  .shop-home .benefits { gap:3px }
+}
+@media (min-width:640px) {
+  .phone-shell {
+    height:min(870px,calc(100dvh - 36px));
+    width:410px;
+    border:9px solid #101114;
+    border-radius:55px;
+    box-shadow:0 0 0 2px #85878c,0 0 0 4px #d5d6d8,0 0 0 5px #888b90,0 25px 55px #17233929;
+  }
+  .phone-status,.phone-status div { display:flex; align-items:center; justify-content:space-between; gap:4px }
+  .phone-status { height:45px; flex:none; padding:0 29px 0 37px; font-size:15px; font-weight:650 }
+  .phone-status:before,.phone-shell:after { content:''; position:absolute; left:50%; transform:translateX(-50%); background:#08090a; border-radius:30px }
+  .phone-status:before { width:112px; height:29px; top:9px }
+  .phone-shell:after { width:125px; height:5px; bottom:8px }
+  .shop-nav { padding-bottom:24px }
+}
+@media (max-height:810px) {
+  .shop-home h1 { margin:12px 0; font-size:25px }
+  .deck { margin:14px 0 }
+  .artwork { height:105px }
+  .feature,.bundle { padding:11px }
+  .shop-home .benefits { padding-block:8px }
+}

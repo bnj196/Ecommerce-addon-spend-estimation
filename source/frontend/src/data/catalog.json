@@ -1,0 +1,1185 @@
+{
+  "totalUniqueMain": 4521,
+  "totalUniqueAddon": 110,
+  "categoryRowCounts": {
+    "CHRISTMAS": 38092,
+    "OTHER": 323045,
+    "GIFT_DECOR": 207260,
+    "KITCHEN_HOME": 152914,
+    "STATIONERY_CRAFT": 68543
+  },
+  "mainProducts": [
+    {
+      "stockCode": "85123A",
+      "description": "WHITE HANGING HEART T-LIGHT HOLDER",
+      "price": 2.95,
+      "orders": 5188,
+      "totalQty": 93697,
+      "category": "GIFT_DECOR"
+    },
+    {
+      "stockCode": "22423",
+      "description": "REGENCY CAKESTAND 3 TIER",
+      "price": 12.75,
+      "orders": 3428,
+      "totalQty": 24899,
+      "category": "KITCHEN_HOME"
+    },
+    {
+      "stockCode": "85099B",
+      "description": "JUMBO BAG RED WHITE SPOTTY",
+      "price": 1.95,
+      "orders": 3360,
+      "totalQty": 94983,
+      "category": "OTHER"
+    },
+    {
+      "stockCode": "84879",
+      "description": "ASSORTED COLOUR BIRD ORNAMENT",
+      "price": 1.69,
+      "orders": 2777,
+      "totalQty": 79913,
+      "category": "GIFT_DECOR"
+    },
+    {
+      "stockCode": "20725",
+      "description": "LUNCH BAG RED SPOTTY",
+      "price": 1.65,
+      "orders": 2678,
+      "totalQty": 38314,
+      "category": "KITCHEN_HOME"
+    },
+    {
+      "stockCode": "21212",
+      "description": "PACK OF 72 RETRO SPOT CAKE CASES",
+      "price": 0.55,
+      "orders": 2654,
+      "totalQty": 91263,
+      "category": "KITCHEN_HOME"
+    },
+    {
+      "stockCode": "21034",
+      "description": "REX CASH+CARRY JUMBO SHOPPER",
+      "price": 0.95,
+      "orders": 2141,
+      "totalQty": 4120,
+      "category": "OTHER"
+    },
+    {
+      "stockCode": "47566",
+      "description": "PARTY BUNTING",
+      "price": 4.95,
+      "orders": 2121,
+      "totalQty": 23607,
+      "category": "GIFT_DECOR"
+    },
+    {
+      "stockCode": "20727",
+      "description": "LUNCH BAG  BLACK SKULL.",
+      "price": 1.65,
+      "orders": 2117,
+      "totalQty": 25820,
+      "category": "KITCHEN_HOME"
+    },
+    {
+      "stockCode": "22383",
+      "description": "LUNCHBAG SUKI  DESIGN",
+      "price": 1.65,
+      "orders": 2100,
+      "totalQty": 24262,
+      "category": "GIFT_DECOR"
+    },
+    {
+      "stockCode": "21232",
+      "description": "STRAWBERRY CERAMIC TRINKET BOX",
+      "price": 1.25,
+      "orders": 2000,
+      "totalQty": 35764,
+      "category": "OTHER"
+    },
+    {
+      "stockCode": "22382",
+      "description": "LUNCHBAG SPACEBOY DESIGN",
+      "price": 1.65,
+      "orders": 1986,
+      "totalQty": 19679,
+      "category": "GIFT_DECOR"
+    },
+    {
+      "stockCode": "21754",
+      "description": "HOME BUILDING BLOCK WORD",
+      "price": 5.95,
+      "orders": 1929,
+      "totalQty": 7468,
+      "category": "OTHER"
+    },
+    {
+      "stockCode": "22384",
+      "description": "LUNCHBAG PINK RETROSPOT",
+      "price": 1.65,
+      "orders": 1922,
+      "totalQty": 20494,
+      "category": "KITCHEN_HOME"
+    },
+    {
+      "stockCode": "22469",
+      "description": "HEART OF WICKER SMALL",
+      "price": 1.65,
+      "orders": 1899,
+      "totalQty": 27182,
+      "category": "GIFT_DECOR"
+    },
+    {
+      "stockCode": "84991",
+      "description": "60 TEATIME FAIRY CAKE CASES",
+      "price": 0.55,
+      "orders": 1880,
+      "totalQty": 53495,
+      "category": "GIFT_DECOR"
+    },
+    {
+      "stockCode": "22139",
+      "description": "RETRO SPOT TEA SET CERAMIC 11 PC",
+      "price": 4.95,
+      "orders": 1873,
+      "totalQty": 10107,
+      "category": "KITCHEN_HOME"
+    },
+    {
+      "stockCode": "20914",
+      "description": "SET/5 RED SPOTTY LID GLASS BOWLS",
+      "price": 2.95,
+      "orders": 1872,
+      "totalQty": 18524,
+      "category": "KITCHEN_HOME"
+    },
+    {
+      "stockCode": "20728",
+      "description": "LUNCH BAG CARS BLUE",
+      "price": 1.65,
+      "orders": 1864,
+      "totalQty": 23575,
+      "category": "KITCHEN_HOME"
+    },
+    {
+      "stockCode": "22470",
+      "description": "HEART OF WICKER LARGE",
+      "price": 2.95,
+      "orders": 1864,
+      "totalQty": 17866,
+      "category": "GIFT_DECOR"
+    },
+    {
+      "stockCode": "22086",
+      "description": "PAPER CHAIN KIT 50'S CHRISTMAS",
+      "price": 2.95,
+      "orders": 1852,
+      "totalQty": 29477,
+      "category": "CHRISTMAS"
+    },
+    {
+      "stockCode": "22197",
+      "description": "POPCORN HOLDER , SMALL",
+      "price": 0.85,
+      "orders": 1852,
+      "totalQty": 77971,
+      "category": "OTHER"
+    },
+    {
+      "stockCode": "82494L",
+      "description": "WOODEN FRAME ANTIQUE WHITE",
+      "price": 2.95,
+      "orders": 1849,
+      "totalQty": 14707,
+      "category": "GIFT_DECOR"
+    },
+    {
+      "stockCode": "22386",
+      "description": "JUMBO BAG PINK WITH WHITE SPOTS",
+      "price": 1.95,
+      "orders": 1827,
+      "totalQty": 37711,
+      "category": "OTHER"
+    },
+    {
+      "stockCode": "22138",
+      "description": "BAKING SET 9 PIECE RETROSPOT",
+      "price": 4.95,
+      "orders": 1766,
+      "totalQty": 9052,
+      "category": "OTHER"
+    },
+    {
+      "stockCode": "21931",
+      "description": "JUMBO STORAGE BAG SUKI",
+      "price": 1.95,
+      "orders": 1765,
+      "totalQty": 26239,
+      "category": "OTHER"
+    },
+    {
+      "stockCode": "22411",
+      "description": "JUMBO SHOPPER VINTAGE RED PAISLEY",
+      "price": 1.95,
+      "orders": 1747,
+      "totalQty": 24690,
+      "category": "OTHER"
+    },
+    {
+      "stockCode": "21080",
+      "description": "SET/20 RED SPOTTY PAPER NAPKINS",
+      "price": 0.85,
+      "orders": 1746,
+      "totalQty": 30214,
+      "category": "STATIONERY_CRAFT"
+    },
+    {
+      "stockCode": "21733",
+      "description": "RED HANGING HEART T-LIGHT HOLDER",
+      "price": 2.95,
+      "orders": 1728,
+      "totalQty": 17643,
+      "category": "GIFT_DECOR"
+    },
+    {
+      "stockCode": "82482",
+      "description": "WOODEN PICTURE FRAME WHITE FINISH",
+      "price": 2.55,
+      "orders": 1726,
+      "totalQty": 15919,
+      "category": "GIFT_DECOR"
+    },
+    {
+      "stockCode": "22457",
+      "description": "NATURAL SLATE HEART CHALKBOARD",
+      "price": 2.95,
+      "orders": 1693,
+      "totalQty": 14508,
+      "category": "GIFT_DECOR"
+    },
+    {
+      "stockCode": "20726",
+      "description": "LUNCH BAG WOODLAND",
+      "price": 1.65,
+      "orders": 1658,
+      "totalQty": 21115,
+      "category": "KITCHEN_HOME"
+    },
+    {
+      "stockCode": "21977",
+      "description": "PACK OF 60 PINK PAISLEY CAKE CASES",
+      "price": 0.55,
+      "orders": 1647,
+      "totalQty": 55270,
+      "category": "KITCHEN_HOME"
+    },
+    {
+      "stockCode": "21181",
+      "description": "PLEASE ONE PERSON  METAL SIGN",
+      "price": 2.1,
+      "orders": 1619,
+      "totalQty": 24513,
+      "category": "GIFT_DECOR"
+    },
+    {
+      "stockCode": "21755",
+      "description": "LOVE BUILDING BLOCK WORD",
+      "price": 5.95,
+      "orders": 1567,
+      "totalQty": 5492,
+      "category": "OTHER"
+    },
+    {
+      "stockCode": "22111",
+      "description": "SCOTTIE DOG HOT WATER BOTTLE",
+      "price": 4.95,
+      "orders": 1565,
+      "totalQty": 9487,
+      "category": "KITCHEN_HOME"
+    },
+    {
+      "stockCode": "21790",
+      "description": "VINTAGE SNAP CARDS",
+      "price": 0.85,
+      "orders": 1555,
+      "totalQty": 25765,
+      "category": "STATIONERY_CRAFT"
+    },
+    {
+      "stockCode": "85099F",
+      "description": "JUMBO BAG STRAWBERRY",
+      "price": 1.95,
+      "orders": 1554,
+      "totalQty": 36098,
+      "category": "OTHER"
+    },
+    {
+      "stockCode": "48138",
+      "description": "DOOR MAT UNION FLAG",
+      "price": 7.49,
+      "orders": 1545,
+      "totalQty": 9974,
+      "category": "OTHER"
+    },
+    {
+      "stockCode": "22112",
+      "description": "CHOCOLATE HOT WATER BOTTLE",
+      "price": 4.95,
+      "orders": 1539,
+      "totalQty": 10326,
+      "category": "KITCHEN_HOME"
+    },
+    {
+      "stockCode": "20724",
+      "description": "RED SPOTTY CHARLOTTE BAG",
+      "price": 0.85,
+      "orders": 1536,
+      "totalQty": 25999,
+      "category": "OTHER"
+    },
+    {
+      "stockCode": "20685",
+      "description": "RED SPOTTY COIR DOORMAT",
+      "price": 7.49,
+      "orders": 1515,
+      "totalQty": 9545,
+      "category": "OTHER"
+    },
+    {
+      "stockCode": "22178",
+      "description": "VICTORIAN GLASS HANGING T-LIGHT",
+      "price": 1.25,
+      "orders": 1504,
+      "totalQty": 37851,
+      "category": "OTHER"
+    },
+    {
+      "stockCode": "85099C",
+      "description": "JUMBO  BAG BAROQUE BLACK WHITE",
+      "price": 1.95,
+      "orders": 1492,
+      "totalQty": 29447,
+      "category": "OTHER"
+    },
+    {
+      "stockCode": "21175",
+      "description": "GIN + TONIC DIET METAL SIGN",
+      "price": 2.1,
+      "orders": 1467,
+      "totalQty": 20432,
+      "category": "GIFT_DECOR"
+    },
+    {
+      "stockCode": "22077",
+      "description": "6 RIBBONS RUSTIC CHARM",
+      "price": 1.65,
+      "orders": 1437,
+      "totalQty": 16284,
+      "category": "GIFT_DECOR"
+    },
+    {
+      "stockCode": "84946",
+      "description": "ANTIQUE SILVER TEA GLASS ETCHED",
+      "price": 1.25,
+      "orders": 1389,
+      "totalQty": 32481,
+      "category": "KITCHEN_HOME"
+    },
+    {
+      "stockCode": "22114",
+      "description": "HOT WATER BOTTLE TEA AND SYMPATHY",
+      "price": 3.95,
+      "orders": 1384,
+      "totalQty": 9325,
+      "category": "KITCHEN_HOME"
+    },
+    {
+      "stockCode": "22666",
+      "description": "RECIPE BOX PANTRY YELLOW DESIGN",
+      "price": 2.95,
+      "orders": 1344,
+      "totalQty": 9807,
+      "category": "GIFT_DECOR"
+    },
+    {
+      "stockCode": "85152",
+      "description": "HAND OVER THE CHOCOLATE   SIGN",
+      "price": 2.1,
+      "orders": 1341,
+      "totalQty": 16404,
+      "category": "GIFT_DECOR"
+    },
+    {
+      "stockCode": "22910",
+      "description": "PAPER CHAIN KIT VINTAGE CHRISTMAS",
+      "price": 2.95,
+      "orders": 1330,
+      "totalQty": 17294,
+      "category": "CHRISTMAS"
+    },
+    {
+      "stockCode": "21843",
+      "description": "RETRO SPOT CAKE STAND",
+      "price": 10.95,
+      "orders": 1321,
+      "totalQty": 5891,
+      "category": "KITCHEN_HOME"
+    },
+    {
+      "stockCode": "84836",
+      "description": "ZINC METAL HEART DECORATION",
+      "price": 1.25,
+      "orders": 1317,
+      "totalQty": 19715,
+      "category": "GIFT_DECOR"
+    },
+    {
+      "stockCode": "21485",
+      "description": "RED SPOT HEART HOT WATER BOTTLE",
+      "price": 4.95,
+      "orders": 1311,
+      "totalQty": 7562,
+      "category": "GIFT_DECOR"
+    },
+    {
+      "stockCode": "22090",
+      "description": "PAPER BUNTING RETRO SPOTS",
+      "price": 2.95,
+      "orders": 1293,
+      "totalQty": 15333,
+      "category": "GIFT_DECOR"
+    },
+    {
+      "stockCode": "20972",
+      "description": "PINK CREAM FELT CRAFT TRINKET BOX",
+      "price": 1.25,
+      "orders": 1281,
+      "totalQty": 20301,
+      "category": "STATIONERY_CRAFT"
+    },
+    {
+      "stockCode": "21166",
+      "description": "COOK WITH WINE METAL SIGN",
+      "price": 1.95,
+      "orders": 1270,
+      "totalQty": 19833,
+      "category": "GIFT_DECOR"
+    },
+    {
+      "stockCode": "84992",
+      "description": "72 SWEETHEART FAIRY CAKE CASES",
+      "price": 0.55,
+      "orders": 1270,
+      "totalQty": 34541,
+      "category": "GIFT_DECOR"
+    },
+    {
+      "stockCode": "22149",
+      "description": "FELTCRAFT 6 FLOWER FRIENDS",
+      "price": 2.1,
+      "orders": 1265,
+      "totalQty": 12373,
+      "category": "STATIONERY_CRAFT"
+    },
+    {
+      "stockCode": "82486",
+      "description": "WOOD S/3 CABINET ANT WHITE FINISH",
+      "price": 7.95,
+      "orders": 1259,
+      "totalQty": 4787,
+      "category": "OTHER"
+    },
+    {
+      "stockCode": "21929",
+      "description": "JUMBO BAG PINK VINTAGE PAISLEY",
+      "price": 1.95,
+      "orders": 1257,
+      "totalQty": 24431,
+      "category": "OTHER"
+    },
+    {
+      "stockCode": "21231",
+      "description": "SWEETHEART CERAMIC TRINKET BOX",
+      "price": 1.25,
+      "orders": 1244,
+      "totalQty": 18775,
+      "category": "GIFT_DECOR"
+    },
+    {
+      "stockCode": "22551",
+      "description": "PLASTERS IN TIN SPACEBOY",
+      "price": 1.65,
+      "orders": 1230,
+      "totalQty": 14951,
+      "category": "KITCHEN_HOME"
+    },
+    {
+      "stockCode": "22355",
+      "description": "CHARLOTTE BAG , SUKI DESIGN",
+      "price": 0.85,
+      "orders": 1227,
+      "totalQty": 19811,
+      "category": "GIFT_DECOR"
+    },
+    {
+      "stockCode": "22727",
+      "description": "ALARM CLOCK BAKELIKE RED",
+      "price": 3.75,
+      "orders": 1226,
+      "totalQty": 8856,
+      "category": "OTHER"
+    },
+    {
+      "stockCode": "21213",
+      "description": "PACK OF 72 SKULL CAKE CASES",
+      "price": 0.55,
+      "orders": 1214,
+      "totalQty": 38927,
+      "category": "KITCHEN_HOME"
+    },
+    {
+      "stockCode": "21928",
+      "description": "JUMBO BAG SCANDINAVIAN PAISLEY",
+      "price": 1.95,
+      "orders": 1209,
+      "totalQty": 23618,
+      "category": "OTHER"
+    },
+    {
+      "stockCode": "21975",
+      "description": "PACK OF 60 DINOSAUR CAKE CASES",
+      "price": 0.55,
+      "orders": 1205,
+      "totalQty": 31105,
+      "category": "KITCHEN_HOME"
+    },
+    {
+      "stockCode": "22326",
+      "description": "ROUND SNACK BOXES ,SET4, WOODLAND",
+      "price": 2.95,
+      "orders": 1197,
+      "totalQty": 14921,
+      "category": "OTHER"
+    },
+    {
+      "stockCode": "48187",
+      "description": "DOOR MAT NEW ENGLAND",
+      "price": 7.49,
+      "orders": 1177,
+      "totalQty": 7205,
+      "category": "OTHER"
+    },
+    {
+      "stockCode": "22556",
+      "description": "PLASTERS IN TIN CIRCUS PARADE",
+      "price": 1.65,
+      "orders": 1168,
+      "totalQty": 13317,
+      "category": "KITCHEN_HOME"
+    },
+    {
+      "stockCode": "22554",
+      "description": "PLASTERS IN TIN WOODLAND ANIMALS",
+      "price": 1.65,
+      "orders": 1166,
+      "totalQty": 13071,
+      "category": "KITCHEN_HOME"
+    },
+    {
+      "stockCode": "22629",
+      "description": "SPACEBOY LUNCH BOX",
+      "price": 1.95,
+      "orders": 1160,
+      "totalQty": 20661,
+      "category": "KITCHEN_HOME"
+    },
+    {
+      "stockCode": "84755",
+      "description": "COLOUR GLASS T-LIGHT HOLDER HANGING",
+      "price": 0.65,
+      "orders": 1140,
+      "totalQty": 39643,
+      "category": "OTHER"
+    },
+    {
+      "stockCode": "22356",
+      "description": "CHARLOTTE BAG , PINK/WHITE SPOTS",
+      "price": 0.85,
+      "orders": 1134,
+      "totalQty": 16711,
+      "category": "OTHER"
+    },
+    {
+      "stockCode": "22699",
+      "description": "ROSES REGENCY TEACUP AND SAUCER",
+      "price": 2.95,
+      "orders": 1118,
+      "totalQty": 12374,
+      "category": "KITCHEN_HOME"
+    },
+    {
+      "stockCode": "22083",
+      "description": "PAPER CHAIN KIT RETRO SPOT",
+      "price": 2.95,
+      "orders": 1114,
+      "totalQty": 13116,
+      "category": "STATIONERY_CRAFT"
+    },
+    {
+      "stockCode": "22624",
+      "description": "IVORY KITCHEN SCALES",
+      "price": 8.5,
+      "orders": 1111,
+      "totalQty": 3014,
+      "category": "KITCHEN_HOME"
+    },
+    {
+      "stockCode": "21791",
+      "description": "VINTAGE HEADS AND TAILS CARD GAME",
+      "price": 1.25,
+      "orders": 1107,
+      "totalQty": 17143,
+      "category": "STATIONERY_CRAFT"
+    },
+    {
+      "stockCode": "22557",
+      "description": "PLASTERS IN TIN VINTAGE PAISLEY",
+      "price": 1.65,
+      "orders": 1070,
+      "totalQty": 10067,
+      "category": "KITCHEN_HOME"
+    },
+    {
+      "stockCode": "20971",
+      "description": "PINK BLUE FELT CRAFT TRINKET BOX",
+      "price": 1.25,
+      "orders": 1055,
+      "totalQty": 20859,
+      "category": "STATIONERY_CRAFT"
+    },
+    {
+      "stockCode": "22952",
+      "description": "72 CAKE CASES VINTAGE CHRISTMAS",
+      "price": 0.55,
+      "orders": 1000,
+      "totalQty": 30764,
+      "category": "CHRISTMAS"
+    },
+    {
+      "stockCode": "22909",
+      "description": "SET OF 20 VINTAGE CHRISTMAS NAPKINS",
+      "price": 0.85,
+      "orders": 973,
+      "totalQty": 15872,
+      "category": "CHRISTMAS"
+    },
+    {
+      "stockCode": "21210",
+      "description": "SET OF 72 RETRO SPOT PAPER  DOILIES",
+      "price": 1.45,
+      "orders": 952,
+      "totalQty": 14858,
+      "category": "STATIONERY_CRAFT"
+    },
+    {
+      "stockCode": "22150",
+      "description": "3 STRIPEY MICE FELTCRAFT",
+      "price": 1.95,
+      "orders": 887,
+      "totalQty": 7767,
+      "category": "STATIONERY_CRAFT"
+    },
+    {
+      "stockCode": "22029",
+      "description": "SPACE BOY BIRTHDAY CARD",
+      "price": 0.42,
+      "orders": 883,
+      "totalQty": 17291,
+      "category": "STATIONERY_CRAFT"
+    },
+    {
+      "stockCode": "20975",
+      "description": "12 PENCILS SMALL TUBE RED SPOTTY",
+      "price": 0.65,
+      "orders": 827,
+      "totalQty": 18017,
+      "category": "STATIONERY_CRAFT"
+    },
+    {
+      "stockCode": "22577",
+      "description": "WOODEN HEART CHRISTMAS SCANDINAVIAN",
+      "price": 0.85,
+      "orders": 775,
+      "totalQty": 13136,
+      "category": "CHRISTMAS"
+    },
+    {
+      "stockCode": "20974",
+      "description": "12 PENCILS SMALL TUBE SKULL",
+      "price": 0.65,
+      "orders": 744,
+      "totalQty": 12961,
+      "category": "STATIONERY_CRAFT"
+    },
+    {
+      "stockCode": "22273",
+      "description": "FELTCRAFT DOLL MOLLY",
+      "price": 2.95,
+      "orders": 737,
+      "totalQty": 7253,
+      "category": "STATIONERY_CRAFT"
+    },
+    {
+      "stockCode": "22271",
+      "description": "FELTCRAFT DOLL ROSIE",
+      "price": 2.95,
+      "orders": 728,
+      "totalQty": 4836,
+      "category": "STATIONERY_CRAFT"
+    },
+    {
+      "stockCode": "22084",
+      "description": "PAPER CHAIN KIT EMPIRE",
+      "price": 2.95,
+      "orders": 724,
+      "totalQty": 8482,
+      "category": "STATIONERY_CRAFT"
+    },
+    {
+      "stockCode": "22578",
+      "description": "WOODEN STAR CHRISTMAS SCANDINAVIAN",
+      "price": 0.29,
+      "orders": 715,
+      "totalQty": 12369,
+      "category": "CHRISTMAS"
+    },
+    {
+      "stockCode": "22759",
+      "description": "SET OF 3 NOTEBOOKS IN PARCEL",
+      "price": 1.65,
+      "orders": 681,
+      "totalQty": 8978,
+      "category": "STATIONERY_CRAFT"
+    },
+    {
+      "stockCode": "22749",
+      "description": "FELTCRAFT PRINCESS CHARLOTTE DOLL",
+      "price": 3.75,
+      "orders": 675,
+      "totalQty": 3516,
+      "category": "STATIONERY_CRAFT"
+    },
+    {
+      "stockCode": "22595",
+      "description": "CHRISTMAS GINGHAM HEART",
+      "price": 0.85,
+      "orders": 672,
+      "totalQty": 12520,
+      "category": "CHRISTMAS"
+    },
+    {
+      "stockCode": "22750",
+      "description": "FELTCRAFT PRINCESS LOLA DOLL",
+      "price": 3.75,
+      "orders": 640,
+      "totalQty": 3146,
+      "category": "STATIONERY_CRAFT"
+    },
+    {
+      "stockCode": "22734",
+      "description": "SET OF 6 RIBBONS VINTAGE CHRISTMAS",
+      "price": 2.89,
+      "orders": 625,
+      "totalQty": 8858,
+      "category": "CHRISTMAS"
+    },
+    {
+      "stockCode": "22333",
+      "description": "RETRO SPORT PARTY BAG + STICKER SET",
+      "price": 1.65,
+      "orders": 619,
+      "totalQty": 9938,
+      "category": "STATIONERY_CRAFT"
+    },
+    {
+      "stockCode": "22274",
+      "description": "FELTCRAFT DOLL EMILY",
+      "price": 2.95,
+      "orders": 611,
+      "totalQty": 3728,
+      "category": "STATIONERY_CRAFT"
+    },
+    {
+      "stockCode": "85049A",
+      "description": "TRADITIONAL CHRISTMAS RIBBONS",
+      "price": 1.25,
+      "orders": 609,
+      "totalQty": 5975,
+      "category": "CHRISTMAS"
+    },
+    {
+      "stockCode": "22940",
+      "description": "FELTCRAFT CHRISTMAS FAIRY",
+      "price": 4.25,
+      "orders": 602,
+      "totalQty": 3446,
+      "category": "CHRISTMAS"
+    },
+    {
+      "stockCode": "23344",
+      "description": "JUMBO BAG 50'S CHRISTMAS",
+      "price": 2.08,
+      "orders": 602,
+      "totalQty": 8954,
+      "category": "CHRISTMAS"
+    },
+    {
+      "stockCode": "22144",
+      "description": "CHRISTMAS CRAFT LITTLE FRIENDS",
+      "price": 2.1,
+      "orders": 588,
+      "totalQty": 4475,
+      "category": "CHRISTMAS"
+    },
+    {
+      "stockCode": "20983",
+      "description": "12 PENCILS TALL TUBE RED SPOTTY",
+      "price": 0.85,
+      "orders": 582,
+      "totalQty": 6108,
+      "category": "STATIONERY_CRAFT"
+    },
+    {
+      "stockCode": "21506",
+      "description": "FANCY FONT BIRTHDAY CARD,",
+      "price": 0.42,
+      "orders": 569,
+      "totalQty": 10838,
+      "category": "STATIONERY_CRAFT"
+    },
+    {
+      "stockCode": "20973",
+      "description": "12 PENCIL SMALL TUBE WOODLAND",
+      "price": 0.65,
+      "orders": 562,
+      "totalQty": 9255,
+      "category": "STATIONERY_CRAFT"
+    },
+    {
+      "stockCode": "84520B",
+      "description": "PACK 20 ENGLISH ROSE PAPER NAPKINS",
+      "price": 0.85,
+      "orders": 556,
+      "totalQty": 6667,
+      "category": "STATIONERY_CRAFT"
+    },
+    {
+      "stockCode": "22579",
+      "description": "WOODEN TREE CHRISTMAS SCANDINAVIAN",
+      "price": 0.85,
+      "orders": 497,
+      "totalQty": 6789,
+      "category": "CHRISTMAS"
+    },
+    {
+      "stockCode": "21098",
+      "description": "CHRISTMAS TOILET ROLL",
+      "price": 1.25,
+      "orders": 478,
+      "totalQty": 6681,
+      "category": "CHRISTMAS"
+    },
+    {
+      "stockCode": "22141",
+      "description": "CHRISTMAS CRAFT TREE TOP ANGEL",
+      "price": 2.1,
+      "orders": 477,
+      "totalQty": 3141,
+      "category": "CHRISTMAS"
+    },
+    {
+      "stockCode": "22142",
+      "description": "CHRISTMAS CRAFT WHITE FAIRY",
+      "price": 1.45,
+      "orders": 468,
+      "totalQty": 4198,
+      "category": "CHRISTMAS"
+    },
+    {
+      "stockCode": "22739",
+      "description": "RIBBON REEL, XMAS SOCK/BAUBLE",
+      "price": 1.65,
+      "orders": 466,
+      "totalQty": 3775,
+      "category": "CHRISTMAS"
+    },
+    {
+      "stockCode": "85048",
+      "description": "15CM CHRISTMAS GLASS BALL 20 LIGHTS",
+      "price": 7.95,
+      "orders": 458,
+      "totalQty": 2586,
+      "category": "CHRISTMAS"
+    },
+    {
+      "stockCode": "22941",
+      "description": "CHRISTMAS LIGHTS 10 REINDEER",
+      "price": 8.5,
+      "orders": 437,
+      "totalQty": 2568,
+      "category": "CHRISTMAS"
+    },
+    {
+      "stockCode": "22602",
+      "description": "CHRISTMAS RETROSPOT HEART WOOD",
+      "price": 0.85,
+      "orders": 430,
+      "totalQty": 6313,
+      "category": "CHRISTMAS"
+    },
+    {
+      "stockCode": "35961",
+      "description": "FOLKART ZINC HEART CHRISTMAS DEC",
+      "price": 0.85,
+      "orders": 418,
+      "totalQty": 10734,
+      "category": "CHRISTMAS"
+    },
+    {
+      "stockCode": "22596",
+      "description": "CHRISTMAS STAR WISH LIST CHALKBOARD",
+      "price": 0.85,
+      "orders": 414,
+      "totalQty": 6120,
+      "category": "CHRISTMAS"
+    },
+    {
+      "stockCode": "22737",
+      "description": "RIBBON REEL CHRISTMAS PRESENT",
+      "price": 1.65,
+      "orders": 413,
+      "totalQty": 3120,
+      "category": "CHRISTMAS"
+    },
+    {
+      "stockCode": "22571",
+      "description": "ROCKING HORSE RED CHRISTMAS",
+      "price": 0.85,
+      "orders": 411,
+      "totalQty": 5532,
+      "category": "CHRISTMAS"
+    }
+  ],
+  "addonProducts": [
+    {
+      "stockCode": "POST",
+      "description": "POSTAGE",
+      "price": 18.0,
+      "orders": 1838,
+      "totalQty": 5333
+    },
+    {
+      "stockCode": "21498",
+      "description": "RED SPOTS  WRAP",
+      "price": 0.42,
+      "orders": 810,
+      "totalQty": 27147
+    },
+    {
+      "stockCode": "21500",
+      "description": "PINK SPOTS  WRAP",
+      "price": 0.42,
+      "orders": 495,
+      "totalQty": 16050
+    },
+    {
+      "stockCode": "21497",
+      "description": "FANCY FONTS BIRTHDAY WRAP",
+      "price": 0.42,
+      "orders": 488,
+      "totalQty": 17575
+    },
+    {
+      "stockCode": "22045",
+      "description": "SPACE BOY GIFT WRAP",
+      "price": 0.42,
+      "orders": 474,
+      "totalQty": 14542
+    },
+    {
+      "stockCode": "37503",
+      "description": "TEA TIME CAKE STAND IN GIFT BOX",
+      "price": 10.75,
+      "orders": 469,
+      "totalQty": 2388
+    },
+    {
+      "stockCode": "21499",
+      "description": "BLUE SPOTS  WRAP",
+      "price": 0.42,
+      "orders": 466,
+      "totalQty": 15425
+    },
+    {
+      "stockCode": "16161P",
+      "description": "WRAP ENGLISH ROSE",
+      "price": 0.42,
+      "orders": 444,
+      "totalQty": 13298
+    },
+    {
+      "stockCode": "16156S",
+      "description": "WRAP PINK FAIRY CAKES",
+      "price": 0.42,
+      "orders": 421,
+      "totalQty": 16686
+    },
+    {
+      "stockCode": "21495",
+      "description": "SKULLS WRAP",
+      "price": 0.42,
+      "orders": 377,
+      "totalQty": 12465
+    },
+    {
+      "stockCode": "16161U",
+      "description": "WRAP,SUKI AND FRIENDS",
+      "price": 0.42,
+      "orders": 319,
+      "totalQty": 10051
+    },
+    {
+      "stockCode": "22704",
+      "description": "WRAP RED APPLES",
+      "price": 0.42,
+      "orders": 300,
+      "totalQty": 8825
+    },
+    {
+      "stockCode": "22959",
+      "description": "WRAP CHRISTMAS VILLAGE",
+      "price": 0.42,
+      "orders": 283,
+      "totalQty": 9738
+    },
+    {
+      "stockCode": "23351",
+      "description": "ROLL WRAP 50'S CHRISTMAS",
+      "price": 1.25,
+      "orders": 278,
+      "totalQty": 3058
+    },
+    {
+      "stockCode": "22047",
+      "description": "EMPIRE GIFT WRAP",
+      "price": 0.42,
+      "orders": 262,
+      "totalQty": 8275
+    },
+    {
+      "stockCode": "23231",
+      "description": "WRAP DOILEY DESIGN",
+      "price": 0.42,
+      "orders": 257,
+      "totalQty": 7225
+    },
+    {
+      "stockCode": "23349",
+      "description": "ROLL WRAP VINTAGE CHRISTMAS",
+      "price": 1.25,
+      "orders": 257,
+      "totalQty": 2857
+    },
+    {
+      "stockCode": "23350",
+      "description": "ROLL WRAP VINTAGE SPOT",
+      "price": 1.25,
+      "orders": 255,
+      "totalQty": 2593
+    },
+    {
+      "stockCode": "C2",
+      "description": "CARRIAGE",
+      "price": 50.0,
+      "orders": 253,
+      "totalQty": 254
+    },
+    {
+      "stockCode": "23232",
+      "description": "WRAP VINTAGE PETALS  DESIGN",
+      "price": 0.42,
+      "orders": 243,
+      "totalQty": 8626
+    },
+    {
+      "stockCode": "23230",
+      "description": "WRAP ALPHABET DESIGN",
+      "price": 0.42,
+      "orders": 233,
+      "totalQty": 7950
+    },
+    {
+      "stockCode": "37500",
+      "description": "TEA TIME TEAPOT IN GIFT BOX",
+      "price": 9.95,
+      "orders": 219,
+      "totalQty": 827
+    },
+    {
+      "stockCode": "22046",
+      "description": "TEA PARTY  WRAPPING PAPER",
+      "price": 0.42,
+      "orders": 207,
+      "totalQty": 6350
+    },
+    {
+      "stockCode": "22986",
+      "description": "GINGHAM ROSE WRAP",
+      "price": 0.42,
+      "orders": 205,
+      "totalQty": 5841
+    },
+    {
+      "stockCode": "22711",
+      "description": "WRAP CIRCUS PARADE",
+      "price": 0.42,
+      "orders": 179,
+      "totalQty": 5327
+    },
+    {
+      "stockCode": "22710",
+      "description": "WRAP I LOVE LONDON",
+      "price": 0.42,
+      "orders": 169,
+      "totalQty": 7129
+    },
+    {
+      "stockCode": "23352",
+      "description": "ROLL WRAP 50'S RED CHRISTMAS",
+      "price": 1.25,
+      "orders": 165,
+      "totalQty": 1596
+    },
+    {
+      "stockCode": "22708",
+      "description": "WRAP DOLLY GIRL",
+      "price": 0.42,
+      "orders": 160,
+      "totalQty": 5350
+    },
+    {
+      "stockCode": "23233",
+      "description": "WRAP POPPIES  DESIGN",
+      "price": 0.42,
+      "orders": 159,
+      "totalQty": 5175
+    },
+    {
+      "stockCode": "37502",
+      "description": "TEA TIME MUG IN GIFT BOX",
+      "price": 2.95,
+      "orders": 153,
+      "totalQty": 810
+    }
+  ]
+}

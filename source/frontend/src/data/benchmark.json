@@ -1,0 +1,35 @@
+[
+  {
+    "Mô hình": "Baseline OLS",
+    "MAE (GBP)": "10.8655",
+    "RMSE (GBP)": "34.6666",
+    "Số dự báo Âm (<0)": "450",
+    "Tỷ lệ dự báo Âm": "8.40%",
+    "Giá trị nhỏ nhất (GBP)": "-27.56",
+    "Tổng doanh thu dự báo": "44558.25",
+    "Doanh thu thực tế": "45547.11",
+    "Chênh lệch doanh thu": "-2.17%"
+  },
+  {
+    "Mô hình": "Tobit Model (MLE)",
+    "MAE (GBP)": "11.072",
+    "RMSE (GBP)": "34.7727",
+    "Số dự báo Âm (<0)": "0",
+    "Tỷ lệ dự báo Âm": "0.00%",
+    "Giá trị nhỏ nhất (GBP)": "0.0",
+    "Tổng doanh thu dự báo": "48942.5",
+    "Doanh thu thực tế": "45547.11",
+    "Chênh lệch doanh thu": "+7.45%"
+  },
+  {
+    "Mô hình": "Two-Part Hurdle Model",
+    "MAE (GBP)": "10.8155",
+    "RMSE (GBP)": "35.4562",
+    "Số dự báo Âm (<0)": "0",
+    "Tỷ lệ dự báo Âm": "0.00%",
+    "Giá trị nhỏ nhất (GBP)": "0.0",
+    "Tổng doanh thu dự báo": "47238.21",
+    "Doanh thu thực tế": "45547.11",
+    "Chênh lệch doanh thu": "+3.71%"
+  }
+]

@@ -1,3 +1,32 @@
+# Python
 *.pyc
 __pycache__/
-models/
+.venv/
+venv/
+*.egg-info/
+
+# Environment & local configs
+.env
+.env.*
+local.properties
+
+# Frontend / Node / Build artifacts
+node_modules/
+dist/
+.vite/
+*.apk
+
+# Ignore legacy/backup model folders, keep production source/models/
+m/**/models/
+m/src_failed/
+
+# Large raw datasets (download separately from UCI Online Retail II)
+online_retail_II.csv
+online_retail_II.xlsx
+online+retail+ii.zip
+Coffee Shop Sales.xlsx
+
+# Scratch / duplicate local preview files
+source/handing_data_set.py
+source/frontend/home-check.png
+source/frontend/home-preview.png

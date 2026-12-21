@@ -1,0 +1,38 @@
+[
+  {
+    "Kịch bản": "Baseline (Hiện tại)",
+    "Tổng doanh thu Add-on kỳ vọng (GBP)": "47238.52",
+    "Tăng trưởng doanh thu (%)": "+0.00%",
+    "Xác suất mua kèm TB (%)": "19.73",
+    "Số đơn Ô 1 + Ô 2 (Chi lớn)": "608",
+    "Tăng trưởng nhóm chi lớn (%)": "+0.00%",
+    "Số đơn Ô 1 (Khách Vàng)": "458"
+  },
+  {
+    "Kịch bản": "Kịch bản A: Upsell +20% tiền hàng chính",
+    "Tổng doanh thu Add-on kỳ vọng (GBP)": "49772.89",
+    "Tăng trưởng doanh thu (%)": "+5.37%",
+    "Xác suất mua kèm TB (%)": "18.79",
+    "Số đơn Ô 1 + Ô 2 (Chi lớn)": "736",
+    "Tăng trưởng nhóm chi lớn (%)": "+21.05%",
+    "Số đơn Ô 1 (Khách Vàng)": "510"
+  },
+  {
+    "Kịch bản": "Kịch bản B: Chiến dịch kích thích mùa lễ hội",
+    "Tổng doanh thu Add-on kỳ vọng (GBP)": "45902.48",
+    "Tăng trưởng doanh thu (%)": "-2.83%",
+    "Xác suất mua kèm TB (%)": "18.61",
+    "Số đơn Ô 1 + Ô 2 (Chi lớn)": "632",
+    "Tăng trưởng nhóm chi lớn (%)": "+3.95%",
+    "Số đơn Ô 1 (Khách Vàng)": "458"
+  },
+  {
+    "Kịch bản": "Kịch bản C: Kết hợp Upsell +20% & Lễ hội",
+    "Tổng doanh thu Add-on kỳ vọng (GBP)": "48343.07",
+    "Tăng trưởng doanh thu (%)": "+2.34%",
+    "Xác suất mua kèm TB (%)": "17.7",
+    "Số đơn Ô 1 + Ô 2 (Chi lớn)": "758",
+    "Tăng trưởng nhóm chi lớn (%)": "+24.67%",
+    "Số đơn Ô 1 (Khách Vàng)": "506"
+  }
+]
